@@ -2,6 +2,7 @@
 #include "GeoLocation.h"
 #include "utils/has_to_string.h"
 #include <nlohmann/json.hpp>
+#include <fstream>
 #include <sstream>
 #include <vector>
 
